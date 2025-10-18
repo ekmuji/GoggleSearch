@@ -2,7 +2,6 @@
 This project demonstrates a **semantic search engine** built with [SpaCy](https://spacy.io/) and [Streamlit](https://streamlit.io/).  
 Unlike traditional keyword search, this engine retrieves documents based on **semantic similarity** — i.e., **meaning**, not just matching words.
 
----
 
 ## Features
 
@@ -11,7 +10,6 @@ Unlike traditional keyword search, this engine retrieves documents based on **se
 -  **Transformer-based similarity:** Computes cosine similarity between the query and corpus embeddings.  
 -  **Interactive Streamlit UI:** Simple web interface for entering queries and viewing ranked results.
 
----
 
 ## How It Works
 
@@ -21,11 +19,20 @@ Unlike traditional keyword search, this engine retrieves documents based on **se
 4. The app calculates **semantic similarity scores** between the query and all corpus documents.  
 5. The top 3 most semantically similar documents are displayed with their similarity scores.
 
----
 
 ##  Installation
 
-### Clone the repository
+### 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/semantic-search-engine.git
-cd semantic-search-engine
+git clone https://github.com/ekmuji/GoggleSearch.git
+cd GoggleSearch
+```
+### 2. Install dependencies
+ - Spacy
+ - Streamlit
+
+### 3. Run using Streamlit
+```bash
+  python -m streamlit run app.py
+```
+ 
